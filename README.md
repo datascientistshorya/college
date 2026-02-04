@@ -184,3 +184,4 @@ Shorya Bisht
 Data Science | Analytics | AI Enthusiast
 
 Building data-driven projects that turn complex datasets into clear insights.
+https://www.linkedin.com/in/shorya-bisht-a20144349/
